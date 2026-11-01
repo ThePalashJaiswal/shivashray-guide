@@ -30,7 +30,7 @@
           "image": "IMG-01",
           "arrow": "start",
           "direction": {
-            "en": "Start at House No. 230 and walk straight to the first right turn",
+            "en": "Start at House No. 230 and drive straight to the first right turn",
             "hi": "मकान नं. 230 से शुरू करें और पहले दाहिने मोड़ तक सीधे चलें"
           },
           "distance_m": null,
@@ -45,8 +45,8 @@
           "image": "IMG-02",
           "arrow": "right",
           "direction": {
-            "en": "Take the first right turn",
-            "hi": "पहला दाहिना मोड़ लें"
+            "en": "Take the second right turn",
+            "hi": "दूसरा दाहिना मोड़ लें"
           },
           "distance_m": null,
           "landmark": {
