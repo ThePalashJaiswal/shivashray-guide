@@ -1,0 +1,73 @@
+{
+  "_help": "Edit this file to change the guide; no code changes needed. path = road centreline [lat, lng]. In each step, from/to are metres along that path. photo is optional: add a file to photos/ and name it here. Text fields take en and hi.",
+  "name": {"en": "Shivashray", "hi": "शिवाश्रय"},
+  "host": {"phone": "916260581214", "arrivalNote": {"en": "", "hi": ""}},
+  "destination": [23.1886667, 77.3589722],
+  "start": {"name": "House No. 230", "pos": [23.190882, 77.368818]},
+  "path": [
+    [23.190882,77.368818],[23.1899,77.367391],[23.1918,77.364794],[23.19106,77.3641],
+    [23.18862,77.36173],[23.18885,77.361233],[23.18899,77.3605],[23.188984,77.359597],
+    [23.187958,77.359452],[23.188022,77.358787],[23.18867,77.35881]
+  ],
+  "alternate": {
+    "path": [[23.190317,77.367777],[23.19141,77.366317],[23.1922,77.365245],[23.1918,77.364794]],
+    "msg": {"en": "You took the first right. That's fine: go to the end of this lane and turn left.", "hi": "आपने पहला दायाँ मोड़ लिया। कोई बात नहीं: इस गली के अंत तक जाएँ और बाएँ मुड़ें।"}
+  },
+  "sideRoads": [
+    [[23.190882,77.368818],[23.19195,77.37035]],
+    [[23.1899,77.367391],[23.18905,77.36665]],
+    [[23.1918,77.364794],[23.1922,77.365245]],
+    [[23.18862,77.36173],[23.18752,77.36065]],
+    [[23.18899,77.3605],[23.18945,77.36062],[23.19035,77.36056]],
+    [[23.188984,77.359597],[23.18935,77.35961]],
+    [[23.188022,77.358787],[23.18822,77.3576]]
+  ],
+  "places": [
+    {"pos": [23.19105,77.36872], "en": "House No. 230", "hi": "मकान नं. 230"},
+    {"pos": [23.18885,77.36039], "en": "Shiva Properties", "hi": "शिवा प्रॉपर्टीज़"},
+    {"pos": [23.18817,77.35925], "minor": true, "en": "Padel World", "hi": "पैडल वर्ल्ड"},
+    {"pos": [23.1886667,77.3589722], "en": "Shivashray", "hi": "शिवाश्रय", "home": true}
+  ],
+  "steps": [
+    {"from":0,"to":70,"turn":"straight","photo":"photos/1.jpg","size":[1144,1000],
+     "en":"Drive towards Kerwa Dam","hi":"केरवा डैम की ओर चलें",
+     "look":{"en":"House No. 230 on your right as you set off","hi":"चलते समय मकान नं. 230 आपके दाएँ हो"},
+     "ring":[300,555,240,100]},
+    {"from":70,"to":182,"turn":"right","photo":"photos/2.jpg","size":[1362,1000],
+     "en":"Take the second right","hi":"दूसरा दायाँ मोड़ लें",
+     "look":{"en":"Small blue board at the corner","hi":"मोड़ पर छोटा नीला बोर्ड"},
+     "arrow":"M610 960 C640 820 690 720 800 690 L960 672","ring":[842,605,50,45]},
+    {"from":182,"to":420,"turn":"straight","photo":"photos/3.jpg","size":[1168,848],
+     "en":"Stay on this lane to the end","hi":"इस गली पर अंत तक चलें",
+     "look":{"en":"White house with a red pointed roof on your right","hi":"दाएँ हाथ पर लाल नुकीली छत वाला सफ़ेद मकान"},
+     "arrow":"M690 820 L700 620","ring":[1090,240,115,160]},
+    {"from":420,"to":521,"turn":"left","photo":"photos/4.jpg","size":[1268,996],
+     "en":"At the end, turn left","hi":"अंत में बाएँ मुड़ें",
+     "look":{"en":"White modern house on your right, open field ahead","hi":"दाएँ सफ़ेद आधुनिक मकान, सामने खुला मैदान"},
+     "arrow":"M590 960 C580 850 560 765 470 745 L300 735","ring":[1110,330,150,210]},
+    {"from":521,"to":870,"turn":"straight","photo":"photos/5.jpg","size":[1272,920],
+     "en":"Keep straight","hi":"सीधे चलते रहें",
+     "look":{"en":"Black and gold gate on your left","hi":"बाएँ हाथ पर काला-सुनहरा गेट"},
+     "arrow":"M640 880 L690 690","ring":[75,690,120,120]},
+    {"from":870,"to":993,"turn":"right","photo":"photos/6.jpg","size":[1146,964],
+     "en":"Turn right towards Shiva Properties","hi":"शिवा प्रॉपर्टीज़ की ओर दाएँ मुड़ें",
+     "look":{"en":"Shady corner, tin-roof shed on the right","hi":"छायादार मोड़, दाएँ टीन की छत"},
+     "arrow":"M560 930 C570 830 590 755 670 735 L800 722","ring":[985,765,150,110]},
+    {"from":993,"to":1126,"turn":"straight","photo":"photos/7.jpg","size":[1400,596],
+     "en":"Go through the white gate","hi":"सफ़ेद गेट के अंदर जाएँ",
+     "look":{"en":"Yellow Shiva Properties cabin on your left. Don't follow the road round to the right","hi":"पीला शिवा प्रॉपर्टीज़ केबिन बाएँ रहे। दाएँ घूमती सड़क पर न जाएँ"},
+     "arrow":"M800 575 L835 400","ring":[245,370,250,190]},
+    {"from":1126,"to":1219,"turn":"left",
+     "en":"Turn left","hi":"बाएँ मुड़ें",
+     "look":{"en":"First left after the gate","hi":"गेट के बाद पहला बायाँ मोड़"}},
+    {"from":1219,"to":1333,"turn":"right",
+     "en":"Turn right after the padel court","hi":"पैडल कोर्ट के बाद दाएँ मुड़ें",
+     "look":{"en":"Padel World court on your right","hi":"दाएँ हाथ पर पैडल वर्ल्ड कोर्ट"}},
+    {"from":1333,"to":1402,"turn":"right",
+     "en":"Turn right again","hi":"फिर दाएँ मुड़ें",
+     "look":{"en":"The last turn","hi":"यह आखिरी मोड़ है"}},
+    {"from":1402,"to":1473,"turn":"arrive",
+     "en":"Shivashray is on your right","hi":"शिवाश्रय आपके दाएँ है",
+     "look":{"en":"Slow down, you're almost there","hi":"धीरे चलें, आप पहुँचने वाले हैं"}}
+  ]
+}

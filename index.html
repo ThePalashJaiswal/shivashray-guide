@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shivashray guide</title>
+<meta name="claude:search" content="A phone navigation guide for the last stretch of road to a house called Shivashray. It shows a photo or turn drawing for each step, the distance to the next turn, a live route map and spoken directions in English or Hindi. Green and marigold, with an Indian milestone that counts down the distance. Also called a last mile guide or visitor directions app.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b4a3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+<section id="home" class="screen">
+  <svg class="scene" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="l1"/><stop offset="1" class="l2"/></linearGradient>
+    </defs>
+    <rect width="400" height="420" fill="url(#sky)"/>
+    <circle class="sun" cx="292" cy="150" r="34"/>
+    <path class="h1" d="M0 212 C50 176 92 172 140 192 C190 160 240 172 282 190 C330 166 372 178 400 192 V300 H0Z"/>
+    <path class="h2" d="M0 236 C60 206 120 222 170 226 C240 206 320 212 400 222 V320 H0Z"/>
+    <path fill="url(#lake)" d="M0 246 C80 238 180 240 262 246 C220 260 90 268 0 264Z"/>
+    <path class="h3" d="M0 264 C110 250 250 246 400 242 V420 H0Z"/>
+    <path class="h4" d="M0 318 C120 292 270 300 400 284 V420 H0Z"/>
+    <path class="rd" d="M196 420 C190 376 300 352 290 322 C282 300 224 300 232 281 C236 271 262 268 277 264 L284 265 C270 271 250 275 249 283 C248 296 322 300 328 326 C334 358 288 380 300 420Z"/>
+    <g class="trees"><path d="M36 262 q-15 -8 -8 -22 q2 -18 18 -17 q16 0 16 18 q8 14 -8 21z"/><path d="M364 252 q-17 -7 -9 -24 q3 -19 20 -17 q18 1 16 20 q7 14 -9 21z"/><path d="M212 262 q-9 -5 -5 -14 q2 -11 11 -10 q10 1 9 11 q5 9 -5 13z"/></g>
+    <g class="house"><path class="wl" d="M262 238 h52 v28 h-52z"/><path class="wd" d="M300 238 h14 v28 h-14z"/><path class="rf" d="M254 240 L288 215 L322 240z"/><path class="lt" d="M269 246h9v9h-9zM284 247h9v19h-9zM303 246h7v8h-7z"/></g>
+    <path class="h5" d="M0 372 C60 346 130 356 206 398 L214 420 H0Z"/>
+    <path class="h5" d="M400 352 C360 360 312 386 296 420 H400Z"/>
+  </svg>
+  <button id="langBtn" class="lang" type="button"></button>
+  <div class="stone"><div class="cap"></div><div class="face"><b id="stoneName"></b><span id="stoneKm"></span></div></div>
+  <div class="panel">
+    <h1 id="hTitle"></h1>
+    <p id="hSub"></p>
+    <button id="go" class="btn main" type="button"></button>
+    <a id="toStart" class="btn line" target="_blank" rel="noopener"></a>
+    <div class="row2">
+      <button id="demo" type="button" class="txt"></button>
+      <button id="fromGate" type="button" class="txt"></button>
+    </div>
+    <p class="small" id="safe"></p>
+  </div>
+</section>
+
+<section id="nav" class="screen" hidden>
+  <header id="sign">
+    <svg id="turnIcon" viewBox="0 0 100 100" aria-hidden="true"></svg>
+    <div><strong id="dist"></strong><h2 id="instr" aria-live="polite"></h2></div>
+    <button id="close" type="button" class="ic"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </header>
+  <a id="alert" role="status" target="_blank" rel="noopener" hidden></a>
+  <div id="stage">
+    <div id="photo"></div>
+    <svg id="map" role="img"></svg>
+    <div class="tabs" role="group"><button id="tPhoto" type="button"></button><button id="tMap" type="button"></button></div>
+    <span id="credit"></span>
+  </div>
+  <div id="foot">
+    <p id="look"></p>
+    <div id="bar"></div>
+    <p id="status"></p>
+    <div class="ctl">
+      <button id="prev" type="button" class="ic big"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="help" type="button" class="btn line"></button>
+      <button id="mute" type="button" class="ic big"></button>
+      <button id="next" type="button" class="ic big main"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section id="done" class="screen" hidden>
+  <svg class="scene" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect width="400" height="420" class="night"/>
+    <circle cx="318" cy="76" r="20" class="moon"/>
+    <path class="h2" d="M0 236 C60 200 120 218 170 222 C240 196 320 206 400 218 V420 H0Z"/>
+    <path class="h4" d="M0 316 C120 300 280 300 400 312 V420 H0Z"/>
+    <path class="wl" d="M92 214 h216 v112 h-216z"/><path class="wd" d="M250 214 h58 v112 h-58z"/>
+    <path class="rf" d="M70 220 L200 128 L330 220z"/>
+    <path class="lt" d="M116 240h36v34h-36zM262 240h32v32h-32z"/><path class="lt" d="M178 326 v-62 a22 22 0 0 1 44 0 v62z"/>
+    <path class="rd" d="M178 326 h44 L282 420 H118Z"/>
+    <path class="gar" d="M92 218 Q119 250 146 218 Q173 250 200 218 Q227 250 254 218 Q281 250 308 218"/>
+    <g id="diyas"></g>
+  </svg>
+  <div class="panel">
+    <h1 id="dTitle"></h1><p id="dSub"></p>
+    <a id="dMap" class="btn main" target="_blank" rel="noopener"></a>
+    <button id="again" type="button" class="btn line"></button>
+  </div>
+</section>
+
+<dialog id="sheet">
+  <h2 id="shT"></h2><p id="shP"></p>
+  <a id="shCall" class="btn main"></a>
+  <a id="shWa" class="btn main" target="_blank" rel="noopener"></a>
+  <a id="shMap" class="btn line" target="_blank" rel="noopener"></a>
+  <button id="shX" type="button" class="btn line"></button>
+</dialog>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
